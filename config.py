@@ -1,0 +1,14 @@
+# Model configuration
+VOCAB_SIZE = 50257
+EMB_DIM = 256
+CONTEXT_LENGTH = 128
+N_LAYERS = 4
+NUM_HEADS = 4
+DROP_RATE = 0.1
+
+# Training configuration
+BATCH_SIZE = 8
+LEARNING_RATE = 0.0004
+WEIGHT_DECAY = 0.1
+EPOCHS = 10
+STRIDE = 1

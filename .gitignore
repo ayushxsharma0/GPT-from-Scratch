@@ -1,0 +1,4 @@
+__pycache__/
+gpt_model.pth
+job.slurm
+logs/
